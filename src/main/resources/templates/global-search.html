@@ -20,7 +20,7 @@
 <body>
 <header class="navbar navbar-expand-lg navbar-dark">
     <label class="mt-2 ms-5 font-weight-bold h5"
-    ><a th:href="@{/dashboard/}">hotdevjobs</a
+    ><a th:href="@{/dashboard/}">Zidio Connect</a
     ><span class="logo_com font-weight-bold h5" style="color: white">
           .com</span
     ></label
@@ -215,7 +215,9 @@
             <th:block th:each="jobPost:${jobPost}">
                 <a th:href="@{/job-details-apply/{id}(id=${jobPost.jobPostId})}"
                    style=" text-decoration:none; color:black;">
-                    <div onclick="window.location=/job-details-apply/{id}(id=${jobPost.jobPostId})" class="job-row">
+                  <div onclick="window.location='/job-details-apply/' + [[${jobPost.jobPostId}]]" class="job-row">
+
+
                         <div class="row ">
                             <div class="col-md-4">
                                 <label class="job-title text-left">
